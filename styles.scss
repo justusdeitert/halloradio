@@ -1,0 +1,39 @@
+@import '~normalize.css/normalize.css';
+
+body {
+    margin: 0;
+}
+
+.background {
+    height: 100vh;
+    background-image:url('/static/background.jpg');
+    background-position: center bottom;
+    background-size: cover;
+
+    border: 15px solid #ee3619;
+    border-top-width: 30px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center
+}
+
+.hallo-radio {
+    background-image:url('/static/holy-radio.png');
+    width: 80%;
+    height: 160px;
+    z-index: 100;
+    position: absolute;
+    top: 60px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    @media(max-width: 768px) {
+        height: 100px;
+    }
+}
+
+iframe {
+    margin-top: 80px;
+}
